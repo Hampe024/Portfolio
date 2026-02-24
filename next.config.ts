@@ -4,8 +4,8 @@ const nextConfig: NextConfig = {
   /* config options here */
   reactCompiler: true,
   output: 'export',
-  basePath: '/portfolio',
-  assetPrefix: '/portfolio/',
+  basePath: '/Portfolio',
+  assetPrefix: '/Portfolio/',
   images: { unoptimized: true },
 };
 
